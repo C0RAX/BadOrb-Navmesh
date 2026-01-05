@@ -1,0 +1,8 @@
+GameProject {
+ ID "GCBadOrbNavmeshes"
+ GUID "6738EEE1BD3F196F"
+ TITLE "GC_BadOrb_Navmeshes"
+ Dependencies {
+     "64A51967EC407267" "58D0FB3206B6F859"
+ }
+}

@@ -1,0 +1,19 @@
+MetaFileClass {
+ Name "{B7C9620AA849DB3C}NavMesh/GC_BadOrb_NavMesh_Soldier.nmn"
+ Configurations {
+  NavMeshResourceClass PC {
+  }
+  NavMeshResourceClass XBOX_ONE : PC {
+  }
+  NavMeshResourceClass XBOX_SERIES : PC {
+  }
+  NavMeshResourceClass PS4 : PC {
+  }
+  NavMeshResourceClass PS5 : PC {
+  }
+  NavMeshResourceClass HEADLESS : PC {
+  }
+  NavMeshResourceClass Xbox : PC {
+  }
+ }
+}
